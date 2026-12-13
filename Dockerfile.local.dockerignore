@@ -1,0 +1,8 @@
+**
+!pom.xml
+!src/main/**
+src/main/resources/application*.properties
+src/main/resources/application*.yml
+**/.env*
+**/*.pem
+**/*.key

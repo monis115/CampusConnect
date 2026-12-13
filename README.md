@@ -4,6 +4,20 @@ CampusConnect coordinates admissions across nine staff and student roles. Agents
 
 [Companion frontend](https://github.com/monis115/CompusConnect) · [Dependencies](pom.xml)
 
+## Local Docker sandbox
+
+Run from the repository root with Docker Compose v2. This is a disposable development configuration. Use fictional records only.
+
+```sh
+docker compose -f compose.local.yaml up --build
+```
+
+The API listens on http://localhost:8080. Start the companion frontend separately. MySQL runs on an internal network with local-only credentials. Mail delivery, scheduled reports and cloud storage are outside the sandbox. The existing deployment Dockerfile is unchanged.
+
+[View the entity relationship map](docs/database.md)
+
+Stop with `docker compose -f compose.local.yaml down -v` to discard sandbox data.
+
 ## How the application fits together
 
 ```mermaid
